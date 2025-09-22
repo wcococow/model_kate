@@ -1,0 +1,13 @@
+include *.txt
+include *.md 
+include *.py
+recursive-include ./my_model/*
+
+include my_model/datasets/*.csv
+include my_model/trained_models/*.pkl
+include my_model/processing/*.py
+incude my_model/VERSION
+include ./tests/*
+
+recursive-exclude * __pycache__
+recursive-exclude * *.py[co]
